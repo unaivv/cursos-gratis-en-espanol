@@ -69,12 +69,12 @@ Ranking completo: [los mejores cursos gratis de SketchUp](https://cursosgratis.p
 
 ### Inglés
 
+- [Curso de Inglés completo (de Cero a B2 en 180 minutos) · todo lo que necesitas saber](https://cursosgratis.pro/languages/curso-de-ingles-completo-de-cero-a-b2-en-180-minutos-todo-lo-nlpfhvo6bvs) — Conquer Languages · YouTube · 3 h · principiante
 - [Curso completo de Inglés para Principiantes: Todo lo que necesitas para Hablar Inglés con fluidez](https://cursosgratis.pro/languages/curso-completo-de-ingles-para-principiantes-todo-lo-que-nece-8-3ln9prmay) — Aprender Inglés Americano · YouTube · 2 h · principiante
 - [Aprende inglés desde cero](https://cursosgratis.pro/languages/aprende-ingles-desde-cero-e) — Maria Jose Armendariz · Udemy · 2 h · principiante
 - [Aprende Inglés Desde Cero - Curso Introductorio](https://cursosgratis.pro/languages/ingles-para-principiantes-curso-de-prueba) — Francis Carlisle: Last Minute English · Udemy · 43 min · principiante
 - [Curso de inglés total - Nive A2 a B1 (parte 1)](https://cursosgratis.pro/languages/curso-de-ingles-total-2024-nive-a2-b1-parte-1) — Albert Didier · Udemy · 2 h · intermedio
 - [Curso de inglés total - Nivel A1 (parte 3)](https://cursosgratis.pro/languages/curso-de-ingles-total-nivel-a1-parte-3) — Albert Didier · Udemy · 1 h · principiante
-- [Curso de inglés total 2024 - Nive A1 (parte 1)](https://cursosgratis.pro/languages/curso-de-ingles-total-2024-nive-a1-parte-1) — Albert Didier · Udemy · 2 h · principiante
 
 Ranking completo: [los mejores cursos gratis de inglés](https://cursosgratis.pro/mejores/mejores-cursos-gratis-ingles)
 
@@ -161,7 +161,7 @@ Todos los cursos de Datos e IA (259): [cursosgratis.pro/data-ai](https://cursosg
 - [Curso gratis De Edición · Cómo Ganar Dinero Editando Vídeos En 2026](https://cursosgratis.pro/design/curso-gratis-de-edicion-como-ganar-dinero-editando-videos-en-m0sixorbj78) — Adrián Sáenz · YouTube · 5 h · principiante
 - [Curso Figma completo 2024 (desde cero y paso a paso)](https://cursosgratis.pro/design/curso-figma-completo-2024-desde-cero-y-paso-a-paso-smp-u-8ynbe) — OscarRGB · YouTube · 4 h · principiante
 
-Todos los cursos de Diseño (100): [cursosgratis.pro/design](https://cursosgratis.pro/design)
+Todos los cursos de Diseño (101): [cursosgratis.pro/design](https://cursosgratis.pro/design)
 
 ### Educación
 
@@ -181,17 +181,17 @@ Todos los cursos de Educación (98): [cursosgratis.pro/education](https://cursos
 - [Curso de AutoCAD - completo](https://cursosgratis.pro/engineering/curso-de-autocad-completo-71vdtojn4sw) — Yoney Gallardo · YouTube · 7 h
 - [Curso AutoCAD 2022 completo · Básico hasta Avanzado](https://cursosgratis.pro/engineering/curso-autocad-2022-completo-basico-hasta-avanzado-srisxdikzvm) — ROMA Ingeniería · YouTube · 7 h
 
-Todos los cursos de Ingeniería y CAD (96): [cursosgratis.pro/engineering](https://cursosgratis.pro/engineering)
+Todos los cursos de Ingeniería y CAD (97): [cursosgratis.pro/engineering](https://cursosgratis.pro/engineering)
 
 ### Idiomas
 
 - [Curso de Inglés completo (Inglés Intermedio B1-B2)](https://cursosgratis.pro/languages/curso-de-ingles-completo-ingles-intermedio-b1-b2-44brysuvuva) — Kale Anders · YouTube · 3 h · intermedio
+- [Curso de Inglés completo (de Cero a B2 en 180 minutos) · todo lo que necesitas saber](https://cursosgratis.pro/languages/curso-de-ingles-completo-de-cero-a-b2-en-180-minutos-todo-lo-nlpfhvo6bvs) — Conquer Languages · YouTube · 3 h · principiante
 - [Curso de Inglés para Principiantes (inglés básico A1-A2)](https://cursosgratis.pro/languages/curso-de-ingles-para-principiantes-ingles-basico-a1-a2-kayfaan-d1k) — Kale Anders · YouTube · 3 h · principiante
 - [Curso de Inglés gratis (De 0 a Avanzado en UN solo video)](https://cursosgratis.pro/languages/curso-de-ingles-gratis-de-0-a-avanzado-en-un-solo-video-aalgv4mbrno) — Kale Anders · YouTube · 3 h · principiante
 - [Curso de inglés completo solo Escuchando desde 0 +9.000 Palabras conectadas SIN Memorizar podcast](https://cursosgratis.pro/languages/curso-de-ingles-completo-solo-escuchando-desde-0-9-000-palab-csokwdt9aiy) — EspeakEnglish Aprender Inglés Rápido y Fácil · YouTube · 2 h · principiante
-- [Curso completo de Inglés para Principiantes: Todo lo que necesitas para Hablar Inglés con fluidez](https://cursosgratis.pro/languages/curso-completo-de-ingles-para-principiantes-todo-lo-que-nece-8-3ln9prmay) — Aprender Inglés Americano · YouTube · 2 h · principiante
 
-Todos los cursos de Idiomas (78): [cursosgratis.pro/languages](https://cursosgratis.pro/languages)
+Todos los cursos de Idiomas (79): [cursosgratis.pro/languages](https://cursosgratis.pro/languages)
 
 ### Marketing
 
@@ -231,7 +231,7 @@ Todos los cursos de Productividad (100): [cursosgratis.pro/productivity](https:/
 - [Curso completo de Python desde cero para Principiantes 2025](https://cursosgratis.pro/programming/curso-completo-de-python-desde-cero-para-principiantes-2025-tkn2i-4n4g) — midudev · YouTube · 9 h · principiante
 - [JavaScript desde cero · Curso tutorial completo gratis por Sergie Code](https://cursosgratis.pro/programming/javascript-desde-cero-curso-tutorial-completo-gratis-por-ser-n8xt5rp-duo) — Sergie Code · YouTube · 8 h · principiante
 
-Todos los cursos de Programación (875): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
+Todos los cursos de Programación (882): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
 
 ### Bienestar
 

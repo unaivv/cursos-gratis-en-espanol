@@ -2,7 +2,7 @@
 
 > Lista curada de los mejores **cursos gratis en español** de YouTube, Udemy y Microsoft Learn: programación, IA, Excel, SQL, inglés, diseño, AutoCAD y más. Cada curso está revisado uno a uno (temario, nivel, duración y si de verdad es gratis).
 
-Esta lista es un extracto de [cursosgratis.pro](https://cursosgratis.pro), un catálogo abierto de más de 2400 cursos gratuitos en español, sin registro. Allí cada curso tiene su ficha con resumen, nivel, temario y un cuestionario para repasar. La lista se actualiza cada semana.
+Esta lista es un extracto de [cursosgratis.pro](https://cursosgratis.pro), un catálogo abierto de más de 2500 cursos gratuitos en español, sin registro. Allí cada curso tiene su ficha con resumen, nivel, temario y un cuestionario para repasar. La lista se actualiza cada semana.
 
 ## Contenido
 
@@ -27,10 +27,10 @@ Esta lista es un extracto de [cursosgratis.pro](https://cursosgratis.pro), un ca
 
 - [Curso de Excel gratis desde Cero — Completo para Principiantes (2026)](https://cursosgratis.pro/productivity/curso-de-excel-gratis-desde-cero-completo-para-principiantes-saw3rothzxw) — De punto y línea - Tech · YouTube · 3 h · principiante
 - [Curso de Excel completo y gratis + 200 ejercicios en 1 video](https://cursosgratis.pro/productivity/curso-de-excel-completo-y-gratis-200-ejercicios-en-1-video-jqyguk4vvjq) — El Tío Tech · YouTube · 5 h
+- [Curso de Excel 365 en un solo video (actualizado a 2026)](https://cursosgratis.pro/productivity/curso-de-excel-365-en-un-solo-video-actualizado-a-2026-g-g7mmrasfk) — Ebm Informatica · YouTube · 8 h
 - [Cursillo Excel Básico](https://cursosgratis.pro/productivity/cursillo-excel-basico) — David Godeau · Udemy · 34 min · principiante
 - [Curso Básico de Microsoft Excel - Funciones, Atajos y Mas](https://cursosgratis.pro/productivity/curso-basico-de-microsoft-excel-funciones-atajos-y-mas) — Jacobo Licon · Udemy · 2 h · principiante
 - [Curso de Excel · Domínalo Hoy](https://cursosgratis.pro/productivity/curso-de-excel-dominalo-hoy) — Limbergh Morales · Udemy · 1 h · principiante
-- [Curso de Excel gratis - Parte 1 (Nivel básico)](https://cursosgratis.pro/productivity/curso-basico-de-excel-c) — Roberto Alaez · Udemy · 2 h · principiante
 
 Ranking completo: [los mejores cursos gratis de Excel](https://cursosgratis.pro/mejores/mejores-cursos-gratis-excel)
 
@@ -125,13 +125,13 @@ Ranking completo: [los mejores cursos gratis de SQL y bases de datos](https://cu
 
 ### Negocios
 
-- [Crea un negocio desde cero · MBA Completo gratis](https://cursosgratis.pro/business/crea-un-negocio-desde-cero-mba-completo-gratis-j3zqply6uxe) — Mario Armenta · YouTube · 11 h · principiante
 - [Configurar la gestión financiera](https://cursosgratis.pro/business/configurar-la-gestion-financiera-dda347a6) — Microsoft Learn · Microsoft Learn · 20 h · intermedio
 - [Configurar y usar la contabilidad general en Dynamics 365 Finance](https://cursosgratis.pro/business/configurar-y-usar-la-contabilidad-general-en-dynamics-365-fi-7d647099) — Microsoft Learn · Microsoft Learn · 14 h
 - [Crear informes para Microsoft Dynamics 365 Business Central](https://cursosgratis.pro/business/crear-informes-para-microsoft-dynamics-365-business-central-becbcec3) — Microsoft Learn · Microsoft Learn · 8 h · intermedio
 - [Procesar operaciones financieras en Business Central](https://cursosgratis.pro/business/procesar-operaciones-financieras-en-business-central-50a170d5) — Microsoft Learn · Microsoft Learn · 8 h · intermedio
+- [Configuración de ventas y compras en Business Central](https://cursosgratis.pro/business/configuracion-de-ventas-y-compras-en-business-central-70353b74) — Microsoft Learn · Microsoft Learn · 6 h
 
-Todos los cursos de Negocios (474): [cursosgratis.pro/business](https://cursosgratis.pro/business)
+Todos los cursos de Negocios (473): [cursosgratis.pro/business](https://cursosgratis.pro/business)
 
 ### Manualidades y hobbies
 
@@ -217,11 +217,11 @@ Todos los cursos de Música (30): [cursosgratis.pro/music](https://cursosgratis.
 
 - [Curso de Excel completo y gratis + 200 ejercicios en 1 video](https://cursosgratis.pro/productivity/curso-de-excel-completo-y-gratis-200-ejercicios-en-1-video-jqyguk4vvjq) — El Tío Tech · YouTube · 5 h
 - [Curso de Excel gratis desde Cero — Completo para Principiantes (2026)](https://cursosgratis.pro/productivity/curso-de-excel-gratis-desde-cero-completo-para-principiantes-saw3rothzxw) — De punto y línea - Tech · YouTube · 3 h · principiante
+- [Curso de Excel 365 en un solo video (actualizado a 2026)](https://cursosgratis.pro/productivity/curso-de-excel-365-en-un-solo-video-actualizado-a-2026-g-g7mmrasfk) — Ebm Informatica · YouTube · 8 h
 - [Curso completo DE Excel 2026 Básico e Intermedio en solo 3 horas · Aprende Desde cero a experto](https://cursosgratis.pro/productivity/curso-completo-de-excel-2026-basico-e-intermedio-en-solo-3-h-aj-ftngqqcw) — Jr. Software Oficial · YouTube · 3 h · principiante
 - [Curso de Excel desde cero para principiantes. empieza aquí 2026.](https://cursosgratis.pro/productivity/curso-de-excel-desde-cero-para-principiantes-empieza-aqui-20-ig7pruev84o) — Excel Cursos - Ericka · YouTube · 2 h · principiante
-- [Curso Completo de Excel Gratis!!](https://cursosgratis.pro/productivity/curso-completo-de-excel-gratis-m8i4fmucpk0) — A2 Capacitación: Excel · YouTube · 2 h · principiante
 
-Todos los cursos de Productividad (100): [cursosgratis.pro/productivity](https://cursosgratis.pro/productivity)
+Todos los cursos de Productividad (101): [cursosgratis.pro/productivity](https://cursosgratis.pro/productivity)
 
 ### Programación
 
@@ -231,7 +231,7 @@ Todos los cursos de Productividad (100): [cursosgratis.pro/productivity](https:/
 - [Curso completo de Python desde cero para Principiantes 2025](https://cursosgratis.pro/programming/curso-completo-de-python-desde-cero-para-principiantes-2025-tkn2i-4n4g) — midudev · YouTube · 9 h · principiante
 - [JavaScript desde cero · Curso tutorial completo gratis por Sergie Code](https://cursosgratis.pro/programming/javascript-desde-cero-curso-tutorial-completo-gratis-por-ser-n8xt5rp-duo) — Sergie Code · YouTube · 8 h · principiante
 
-Todos los cursos de Programación (882): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
+Todos los cursos de Programación (887): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
 
 ### Bienestar
 

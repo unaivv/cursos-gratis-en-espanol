@@ -37,11 +37,11 @@ Ranking completo: [los mejores cursos gratis de Excel](https://cursosgratis.pro/
 ### AutoCAD
 
 - [Curso básico Autocad 2026 - Curso completo en español](https://cursosgratis.pro/engineering/curso-basico-autocad-2026-curso-completo-en-espanol-mfxqhj1g8ue) — Dwisest · YouTube · 4 h · principiante
+- [Curso de AutoCAD Completo en Espanol](https://cursosgratis.pro/engineering/curso-de-autocad-completo-en-espanol-ljh2vg6vtbo) — Lucho Academy · YouTube · 10 h · principiante
 - [Autodesk · Autocad 2019 Aprende Autocad de 0 a 100 · Diseño 2D](https://cursosgratis.pro/engineering/autocad2019b) — Cursos Go · Udemy · 5 h · principiante
 - [AutoCAD para principiantes · tutorial en español · Curso arquitectura 2D desde cero](https://cursosgratis.pro/engineering/autocad-para-principiantes-tutorial-en-espanol-curso-arquite-21ionct8zyo) — arqMANES · YouTube · 2 h · principiante
 - [Curso AutoCAD 2022 completo · Básico hasta Avanzado](https://cursosgratis.pro/engineering/curso-autocad-2022-completo-basico-hasta-avanzado-srisxdikzvm) — ROMA Ingeniería · YouTube · 7 h
 - [Curso de AutoCAD - completo](https://cursosgratis.pro/engineering/curso-de-autocad-completo-71vdtojn4sw) — Yoney Gallardo · YouTube · 7 h
-- [Introducción a Autodesk AutoCAD #01 - Clase inicial para principiantes / curso desde cero](https://cursosgratis.pro/engineering/introduccion-a-autodesk-autocad-01-clase-inicial-para-princi-vxwmfl2zkvm) — De punto y línea · YouTube · 45 min · principiante
 
 Ranking completo: [los mejores cursos gratis de AutoCAD](https://cursosgratis.pro/mejores/mejores-cursos-gratis-autocad)
 
@@ -131,7 +131,7 @@ Ranking completo: [los mejores cursos gratis de SQL y bases de datos](https://cu
 - [Procesar operaciones financieras en Business Central](https://cursosgratis.pro/business/procesar-operaciones-financieras-en-business-central-50a170d5) — Microsoft Learn · Microsoft Learn · 8 h · intermedio
 - [Configuración de ventas y compras en Business Central](https://cursosgratis.pro/business/configuracion-de-ventas-y-compras-en-business-central-70353b74) — Microsoft Learn · Microsoft Learn · 6 h
 
-Todos los cursos de Negocios (473): [cursosgratis.pro/business](https://cursosgratis.pro/business)
+Todos los cursos de Negocios (474): [cursosgratis.pro/business](https://cursosgratis.pro/business)
 
 ### Manualidades y hobbies
 
@@ -151,7 +151,7 @@ Todos los cursos de Manualidades y hobbies (25): [cursosgratis.pro/crafts](https
 - [Curso de machine learning desde cero · (completo)](https://cursosgratis.pro/data-ai/curso-de-machine-learning-desde-cero-completo-xyu2pzktqe0) — Adrian Cancino · YouTube · 5 h · principiante
 - [Desarrollo de agentes de inteligencia artificial en Azure](https://cursosgratis.pro/data-ai/desarrollo-de-agentes-de-inteligencia-artificial-en-azure-99e3ad1a) — Microsoft Learn · Microsoft Learn · 11 h · avanzado
 
-Todos los cursos de Datos e IA (259): [cursosgratis.pro/data-ai](https://cursosgratis.pro/data-ai)
+Todos los cursos de Datos e IA (260): [cursosgratis.pro/data-ai](https://cursosgratis.pro/data-ai)
 
 ### Diseño
 
@@ -178,10 +178,10 @@ Todos los cursos de Educación (98): [cursosgratis.pro/education](https://cursos
 - [Curso básico Revit 2026 - Curso completo en español](https://cursosgratis.pro/engineering/curso-basico-revit-2026-curso-completo-en-espanol-si4swnfkqbe) — Dwisest · YouTube · 9 h · principiante
 - [Curso de SketchUp + V-Ray completo desde cero](https://cursosgratis.pro/engineering/curso-de-sketchup-v-ray-completo-desde-cero-mtgb4zap0ei) — VIMstudio Cursos · YouTube · 5 h · principiante
 - [Curso básico Autocad 2026 - Curso completo en español](https://cursosgratis.pro/engineering/curso-basico-autocad-2026-curso-completo-en-espanol-mfxqhj1g8ue) — Dwisest · YouTube · 4 h · principiante
+- [Curso de AutoCAD Completo en Espanol](https://cursosgratis.pro/engineering/curso-de-autocad-completo-en-espanol-ljh2vg6vtbo) — Lucho Academy · YouTube · 10 h · principiante
 - [Curso de AutoCAD - completo](https://cursosgratis.pro/engineering/curso-de-autocad-completo-71vdtojn4sw) — Yoney Gallardo · YouTube · 7 h
-- [Curso AutoCAD 2022 completo · Básico hasta Avanzado](https://cursosgratis.pro/engineering/curso-autocad-2022-completo-basico-hasta-avanzado-srisxdikzvm) — ROMA Ingeniería · YouTube · 7 h
 
-Todos los cursos de Ingeniería y CAD (97): [cursosgratis.pro/engineering](https://cursosgratis.pro/engineering)
+Todos los cursos de Ingeniería y CAD (98): [cursosgratis.pro/engineering](https://cursosgratis.pro/engineering)
 
 ### Idiomas
 
@@ -231,7 +231,7 @@ Todos los cursos de Productividad (101): [cursosgratis.pro/productivity](https:/
 - [Curso completo de Python desde cero para Principiantes 2025](https://cursosgratis.pro/programming/curso-completo-de-python-desde-cero-para-principiantes-2025-tkn2i-4n4g) — midudev · YouTube · 9 h · principiante
 - [JavaScript desde cero · Curso tutorial completo gratis por Sergie Code](https://cursosgratis.pro/programming/javascript-desde-cero-curso-tutorial-completo-gratis-por-ser-n8xt5rp-duo) — Sergie Code · YouTube · 8 h · principiante
 
-Todos los cursos de Programación (887): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
+Todos los cursos de Programación (891): [cursosgratis.pro/programming](https://cursosgratis.pro/programming)
 
 ### Bienestar
 
